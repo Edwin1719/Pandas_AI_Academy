@@ -1,0 +1,38 @@
+# PandasAI versión estable que funciona con Streamlit
+pandasai==1.5.11
+pandas>=1.5.3,<2.1.0
+openai>=0.27.0,<2.0.0
+
+# Streamlit versión compatible
+streamlit==1.27.2
+
+# Librerías de visualización avanzada
+plotly>=5.0.0
+altair>=4.2.0
+seaborn>=0.11.0
+streamlit-plotly-events>=0.0.6
+streamlit-aggrid>=0.3.4
+
+# Utilidades adicionales
+python-dotenv>=1.0.0
+Pillow>=9.0.0,<11.0.0
+
+# Matplotlib para gráficos (requerido por PandasAI)
+matplotlib>=3.5.0
+
+# Dependencias adicionales para PandasAI 1.5.11
+protobuf>=4.21.6
+
+# Para análisis estadístico avanzado
+scipy>=1.9.0
+numpy>=1.21.0
+statsmodels>=0.13.0
+
+# Funcionalidades educativas
+pycaret>=3.2.0
+
+# Fix para conflictos de dependencias
+duckdb>=0.8.1,<0.9.0
+
+# Dependencias para Data Cleaner module
+scikit-learn>=1.3.0

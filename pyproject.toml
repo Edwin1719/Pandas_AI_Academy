@@ -1,0 +1,54 @@
+[project]
+name = "pandasai-academy"
+version = "1.0.0"
+description = "Herramienta educativa para análisis de datos con inteligencia artificial usando PandasAI y Streamlit"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "PandasAI Academy Team"}
+]
+keywords = ["data-analysis", "education", "ai", "pandas", "streamlit", "openai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
+dependencies = [
+    "pandasai==1.5.11",
+    "pandas>=1.5.3,<2.1.0",
+    "openai>=0.27.0,<2.0.0",
+    "streamlit==1.27.2",
+    "plotly>=5.0.0",
+    "altair>=4.2.0",
+    "seaborn>=0.11.0",
+    "streamlit-plotly-events>=0.0.6",
+    "streamlit-aggrid>=0.3.4",
+    "python-dotenv>=1.0.0",
+    "Pillow>=9.0.0,<11.0.0",
+    "matplotlib>=3.5.0",
+    "protobuf>=4.21.6",
+    "scipy>=1.9.0",
+    "numpy>=1.21.0",
+    "statsmodels>=0.13.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/tu-usuario/pandasai-academy"
+Repository = "https://github.com/tu-usuario/pandasai-academy"
+Issues = "https://github.com/tu-usuario/pandasai-academy/issues"
+Documentation = "https://github.com/tu-usuario/pandasai-academy#readme"
+
+[project.scripts]
+pandasai-academy = "PandasAI_Academy:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
